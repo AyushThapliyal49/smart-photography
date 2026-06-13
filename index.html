@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Smart Photography – Premium wedding and event photography studio in New Delhi, India. Capturing timeless moments with cinematic artistry." />
+  <meta name="keywords" content="Smart Photography, wedding photographer Delhi, pre-wedding shoots, candid photography, event photographer New Delhi" />
+  <meta property="og:title" content="Smart Photography | New Delhi" />
+  <meta property="og:description" content="Cinematic wedding and event photography in New Delhi. Book your session today." />
+  <meta property="og:type" content="website" />
+  <title>Smart Photography | Premium Studio – New Delhi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ═══════════════════ NAV ═══════════════════ -->
+<nav class="nav" id="nav">
+  <a href="#home" class="nav-logo">Smart <span>Photography</span></a>
+  <button class="nav-burger" id="burger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#booking">Book Now</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero" id="home">
+  <!-- Slideshow background -->
+  <div class="hero-slides" id="heroSlides">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1800&q=80')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1800&q=80')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1563241527-3004b7be0b29?w=1800&q=80')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1800&q=80')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1800&q=80')"></div>
+  </div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">New Delhi's Premier Studio</p>
+    <h1 class="hero-title">Smart<br/><em>Photography</em></h1>
+    <p class="hero-tagline">Every frame, a story. Every moment, eternal.</p>
+    <div class="hero-ctas">
+      <a href="#booking" class="btn btn-primary">Book Now</a>
+      <a href="#portfolio" class="btn btn-ghost">View Portfolio</a>
+    </div>
+  </div>
+
+  <div class="hero-scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+
+  <div class="slide-indicators" id="slideIndicators">
+    <span class="dot active" data-index="0"></span>
+    <span class="dot" data-index="1"></span>
+    <span class="dot" data-index="2"></span>
+    <span class="dot" data-index="3"></span>
+    <span class="dot" data-index="4"></span>
+  </div>
+</section>
+
+<!-- ═══════════════════ STATS BAR ═══════════════════ -->
+<div class="stats-bar">
+  <div class="stat"><span class="stat-num" data-target="1200">0</span><span class="stat-unit">+</span><p>Weddings Captured</p></div>
+  <div class="stat-divider"></div>
+  <div class="stat"><span class="stat-num" data-target="8">0</span><span class="stat-unit">+</span><p>Years of Excellence</p></div>
+  <div class="stat-divider"></div>
+  <div class="stat"><span class="stat-num" data-target="98">0</span><span class="stat-unit">%</span><p>Client Satisfaction</p></div>
+  <div class="stat-divider"></div>
+  <div class="stat"><span class="stat-num" data-target="45">0</span><span class="stat-unit">+</span><p>Awards Won</p></div>
+</div>
+
+<!-- ═══════════════════ PORTFOLIO ═══════════════════ -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Our Work</p>
+      <h2 class="section-title">The Portfolio</h2>
+      <p class="section-sub">A curated selection of moments that moved us — and will move you.</p>
+    </div>
+
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="weddings">Weddings</button>
+      <button class="filter-btn" data-filter="prewedding">Pre-Weddings</button>
+      <button class="filter-btn" data-filter="reception">Receptions</button>
+      <button class="filter-btn" data-filter="candid">Candid</button>
+    </div>
+
+    <div class="portfolio-grid" id="portfolioGrid">
+
+      <div class="portfolio-item" data-category="weddings">
+        <img src="https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=800&q=80" alt="Wedding ceremony Delhi" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Weddings</p>
+          <h3>Arjun &amp; Priya</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1519741347686-c1e0aadf4611?w=1400&q=90" data-caption="Arjun & Priya — Delhi">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="prewedding">
+        <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=800&q=80" alt="Pre-wedding shoot" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Pre-Wedding</p>
+          <h3>Rahul &amp; Sneha</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=1400&q=90" data-caption="Rahul & Sneha Pre-Wedding">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item portfolio-item--tall" data-category="candid">
+        <img src="https://images.unsplash.com/photo-1563241527-3004b7be0b29?w=800&q=80" alt="Candid wedding moment" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Candid</p>
+          <h3>Unscripted Joy</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1563241527-3004b7be0b29?w=1400&q=90" data-caption="Candid Moments">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="reception">
+        <img src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=800&q=80" alt="Reception celebration" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Reception</p>
+          <h3>A Night to Remember</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=1400&q=90" data-caption="Reception — Grand Ballroom">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="weddings">
+        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&q=80" alt="Indian wedding ceremony" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Weddings</p>
+          <h3>Vikram &amp; Ananya</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1400&q=90" data-caption="Vikram & Ananya">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="prewedding">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=800&q=80" alt="Pre-wedding couple" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Pre-Wedding</p>
+          <h3>Golden Hour</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?w=1400&q=90" data-caption="Golden Hour Session">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item portfolio-item--wide" data-category="reception">
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200&q=80" alt="Reception hall" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Reception</p>
+          <h3>Grand Celebration</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1400&q=90" data-caption="Grand Reception">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="candid">
+        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=800&q=80" alt="Candid moments" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Candid</p>
+          <h3>Pure Emotion</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1400&q=90" data-caption="Pure Emotion">&#x26F6;</button>
+        </div>
+      </div>
+
+      <div class="portfolio-item" data-category="weddings">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80" alt="Wedding portrait" loading="lazy"/>
+        <div class="portfolio-overlay">
+          <p class="portfolio-cat">Weddings</p>
+          <h3>Rohan &amp; Divya</h3>
+          <button class="portfolio-zoom" data-src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=90" data-caption="Rohan & Divya">&#x26F6;</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Reel strip -->
+<div class="reel-strip">
+  <div class="reel-track">
+    <span>Weddings</span><span>·</span>
+    <span>Pre-Weddings</span><span>·</span>
+    <span>Receptions</span><span>·</span>
+    <span>Candid Moments</span><span>·</span>
+    <span>Portraits</span><span>·</span>
+    <span>Destination Shoots</span><span>·</span>
+    <span>Weddings</span><span>·</span>
+    <span>Pre-Weddings</span><span>·</span>
+    <span>Receptions</span><span>·</span>
+    <span>Candid Moments</span><span>·</span>
+    <span>Portraits</span><span>·</span>
+    <span>Destination Shoots</span><span>·</span>
+  </div>
+</div>
+
+<!-- ═══════════════════ ABOUT ═══════════════════ -->
+<section class="section section--dark" id="about">
+  <div class="container about-grid">
+    <div class="about-visual">
+      <div class="about-img-frame">
+        <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=900&q=85" alt="Smart Photography studio team" />
+        <div class="about-img-accent"></div>
+      </div>
+      <div class="about-quote">
+        <blockquote>"We don't just photograph weddings. We compose legacies."</blockquote>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-eyebrow">Our Story</p>
+      <h2 class="section-title">Craft Rooted<br/><em>in Delhi</em></h2>
+      <p>Smart Photography was born from a singular obsession: the belief that every love story deserves to be told with the same care as a great film. For over eight years, we have documented the most intimate and grand celebrations across New Delhi and beyond — from hushed morning ceremonies in Lodhi Gardens to palatial receptions in five-star ballrooms.</p>
+      <p>Our team brings together cinematic sensibility, technical mastery, and an almost invisible presence on the day — so your moments unfold naturally, and we capture them exactly as they are: real, raw, and luminous.</p>
+      <ul class="about-pillars">
+        <li>
+          <div class="pillar-icon">◈</div>
+          <div>
+            <h4>Cinematic Vision</h4>
+            <p>Every shoot is storyboarded with the discipline of a film director.</p>
+          </div>
+        </li>
+        <li>
+          <div class="pillar-icon">◈</div>
+          <div>
+            <h4>Unobtrusive Presence</h4>
+            <p>We disappear into the event so you live it fully — and rediscover it later.</p>
+          </div>
+        </li>
+        <li>
+          <div class="pillar-icon">◈</div>
+          <div>
+            <h4>Premium Delivery</h4>
+            <p>Edited albums and reels delivered in archival quality within 30 days.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ PACKAGES ═══════════════════ -->
+<section class="section" id="packages">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Packages</p>
+      <h2 class="section-title">Choose Your Story</h2>
+      <p class="section-sub">Every package is fully customisable — speak to us for a bespoke quote.</p>
+    </div>
+    <div class="packages-grid">
+      <div class="package-card">
+        <p class="pkg-tier">Essential</p>
+        <h3 class="pkg-name">Silver Frame</h3>
+        <ul class="pkg-features">
+          <li>8 Hours Coverage</li>
+          <li>2 Photographers</li>
+          <li>400 Edited Photos</li>
+          <li>Online Gallery</li>
+          <li>1 Cinematic Reel (3 min)</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline">Book This</a>
+      </div>
+      <div class="package-card package-card--featured">
+        <div class="pkg-badge">Most Popular</div>
+        <p class="pkg-tier">Signature</p>
+        <h3 class="pkg-name">Gold Lens</h3>
+        <ul class="pkg-features">
+          <li>16 Hours Coverage</li>
+          <li>3 Photographers + Videographer</li>
+          <li>800 Edited Photos</li>
+          <li>Premium Printed Album</li>
+          <li>Cinematic Film (10 min)</li>
+          <li>Drone Aerial Shots</li>
+        </ul>
+        <a href="#booking" class="btn btn-primary">Book This</a>
+      </div>
+      <div class="package-card">
+        <p class="pkg-tier">Ultimate</p>
+        <h3 class="pkg-name">Platinum Reel</h3>
+        <ul class="pkg-features">
+          <li>Full Wedding Weekend</li>
+          <li>5-Person Team</li>
+          <li>Unlimited Edited Photos</li>
+          <li>Luxury Hardcover Albums ×2</li>
+          <li>Feature Film (30 min)</li>
+          <li>Drone + 4K Videography</li>
+          <li>Dedicated Account Manager</li>
+        </ul>
+        <a href="#booking" class="btn btn-outline">Book This</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ BOOKING ═══════════════════ -->
+<section class="section section--dark" id="booking">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Reserve Your Date</p>
+      <h2 class="section-title">Book a Session</h2>
+      <p class="section-sub">Fill in the details below and we'll get back within 24 hours.</p>
+    </div>
+
+    <div class="booking-grid">
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Full Name *</label>
+            <input type="text" id="fname" name="fname" placeholder="Arjun Sharma" required />
+            <span class="form-error" id="fnameErr">Please enter your name.</span>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number *</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+            <span class="form-error" id="phoneErr">Please enter a valid phone number.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          <span class="form-error" id="emailErr">Please enter a valid email.</span>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="eventDate">Event Date *</label>
+            <input type="date" id="eventDate" name="eventDate" required />
+            <span class="form-error" id="dateErr">Please select a date.</span>
+          </div>
+          <div class="form-group">
+            <label for="package">Package *</label>
+            <select id="package" name="package" required>
+              <option value="">— Select Package —</option>
+              <option value="silver">Silver Frame – Essential</option>
+              <option value="gold">Gold Lens – Signature</option>
+              <option value="platinum">Platinum Reel – Ultimate</option>
+              <option value="custom">Custom Package</option>
+            </select>
+            <span class="form-error" id="pkgErr">Please select a package.</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="location">Event Location / Venue *</label>
+          <input type="text" id="location" name="location" placeholder="The Leela Palace, New Delhi" required />
+          <span class="form-error" id="locErr">Please enter the venue.</span>
+        </div>
+        <div class="form-group">
+          <label for="message">Additional Notes</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us about your vision, special requirements, or questions…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Send Booking Request</button>
+      </form>
+
+      <div class="booking-sidebar">
+        <div class="booking-info-card">
+          <h4>Why Book Early?</h4>
+          <p>Our calendar fills up 4–6 months in advance, especially for peak wedding season (Oct–Feb). Reserve your date to avoid disappointment.</p>
+        </div>
+        <div class="booking-info-card">
+          <h4>What Happens Next?</h4>
+          <ol>
+            <li>We review your request within 24 hrs</li>
+            <li>Schedule a discovery call</li>
+            <li>Finalise package & sign agreement</li>
+            <li>30% advance to confirm the date</li>
+          </ol>
+        </div>
+        <div class="booking-contact-quick">
+          <p>Prefer to call?</p>
+          <a href="tel:9899660313" class="btn btn-ghost btn-full">📞 98996 60313</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Confirmation overlay -->
+  <div class="booking-confirm" id="bookingConfirm">
+    <div class="confirm-box">
+      <div class="confirm-icon">✓</div>
+      <h3>Request Received!</h3>
+      <p>Thank you for choosing Smart Photography. Our team will reach out within 24 hours to confirm your booking.</p>
+      <a href="#home" class="btn btn-primary">Back to Home</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+<section class="section testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Kind Words</p>
+      <h2 class="section-title">What Our Couples Say</h2>
+    </div>
+    <div class="testimonial-track" id="testimonialTrack">
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Smart Photography didn't just capture our wedding — they created a film that makes us cry happy tears every time we watch it. Worth every rupee."</p>
+        <cite>— Priya &amp; Karthik, Delhi</cite>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"The team was invisible on the day but the results were magical. Every detail, every glance, every tear was caught perfectly."</p>
+        <cite>— Ananya Mehta, Gurgaon</cite>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"Professional, creative, and genuinely passionate. The pre-wedding shoot felt like a movie production. Highly recommend the Gold Lens package."</p>
+        <cite>— Rohan &amp; Divya, Noida</cite>
+      </div>
+      <div class="testimonial-card">
+        <div class="t-stars">★★★★★</div>
+        <p>"From inquiry to delivery, the experience was five-star. They delivered our album in under three weeks and it was breathtaking."</p>
+        <cite>— Sanjay Kapoor, New Delhi</cite>
+      </div>
+    </div>
+    <div class="testimonial-nav">
+      <button id="tPrev" aria-label="Previous">←</button>
+      <button id="tNext" aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ CONTACT ═══════════════════ -->
+<section class="section section--dark" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">Get in Touch</p>
+      <h2 class="section-title">Find Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Studio Address</h4>
+            <p>New Delhi, India</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:9899660313">+91 98996 60313</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:hello@smartphotography.in">hello@smartphotography.in</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div>
+            <h4>Studio Hours</h4>
+            <p>Mon – Sat: 10:00 AM – 7:00 PM</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d448193.9517760613!2d76.76357278603506!3d28.644287493808868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5b347eb62d%3A0x52c2b7494e204dce!2sNew%20Delhi%2C%20Delhi%2C%20India!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Smart Photography – New Delhi">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">Smart <span>Photography</span></p>
+      <p>Capturing life's most luminous moments<br/>from the heart of New Delhi.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Navigate</h5>
+      <a href="#home">Home</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#booking">Book Now</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-links">
+      <h5>Services</h5>
+      <a href="#portfolio">Wedding Photography</a>
+      <a href="#portfolio">Pre-Wedding Shoots</a>
+      <a href="#portfolio">Reception Coverage</a>
+      <a href="#portfolio">Candid Photography</a>
+      <a href="#portfolio">Destination Shoots</a>
+    </div>
+    <div class="footer-links">
+      <h5>Contact</h5>
+      <a href="tel:9899660313">+91 98996 60313</a>
+      <a href="mailto:hello@smartphotography.in">hello@smartphotography.in</a>
+      <a>New Delhi, India</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Smart Photography. All rights reserved. | New Delhi, India</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8592;</button>
+  <div class="lightbox-content">
+    <img id="lightboxImg" src="" alt="" />
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+  <button class="lightbox-next" id="lightboxNext" aria-label="Next">&#8594;</button>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
